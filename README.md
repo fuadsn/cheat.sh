@@ -318,6 +318,16 @@ CHTSH_QUERY_OPTIONS="style=native"
 
 (`curl cht.sh/:styles-demo` to see all supported styles).
 
+On a light terminal background, try `CHTSH_QUERY_OPTIONS="style=vs"`.
+For a one-off request, add `?style=vs` to the URL:
+
+```bash
+curl 'https://cheat.sh/python/list+comprehension?style=vs'
+```
+
+This selects a theme for the response; it does not detect the terminal's
+background. Use `?T` for plain text if you prefer your terminal's own colors.
+
 Other cht.sh configuration parameters:
 
 ```bash
